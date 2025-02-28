@@ -39,6 +39,7 @@
 
 | Package | Description |
 |---|---|
+| capesolo.vm | Standalone sandbox tool with unpacker and debugger |
 | ollydbg.plugin.ollydumpex.vm | This plugin is process memory dumper for OllyDbg and Immunity Debugger. OllyDumpEx = OllyDump + PE Dumper - obsoleted + useful features |
 | ollydbg.plugin.scyllahide.vm | ScyllaHide is an advanced open-source x64/x86 user mode Anti-Anti-Debug library. |
 | ollydbg.vm | OllyDbg is a 32-bit assembler level analysing debugger for Windows. Emphasis on binary code analysis makes it particularly useful in cases where source is unavailable. |
@@ -50,6 +51,7 @@
 | x64dbg.plugin.dbgchild.vm | DbgChild is an x64dbg plugin to automatically attach to spawned child processes. |
 | x64dbg.plugin.ollydumpex.vm | This plugin is process memory dumper for OllyDbg and Immunity Debugger. OllyDumpEx = OllyDump + PE Dumper - obsoleted + useful features |
 | x64dbg.plugin.scyllahide.vm | ScyllaHide is an advanced open-source x64/x86 user mode Anti-Anti-Debug library. |
+| x64dbg.plugin.x64dbgpy.vm | Automating x64dbg using Python. |
 | x64dbg.vm | An open-source x64/x32 debugger for Windows. |
 
 
@@ -241,6 +243,7 @@
 
 | Package | Description |
 |---|---|
+| invoke-thehash.vm | Invoke-TheHash contains PowerShell functions for performing pass the hash WMI and SMB tasks. |
 | sharpexec.vm | SharpExec is an offensive security C# tool designed to aid with lateral movement. |
 
 
@@ -261,6 +264,7 @@
 | fiddler.vm | Intercepts, decrypts, and analyzes HTTPS traffic |
 | internet_detector.vm | Tool that changes the background and a taskbar icon if it detects internet connectivity |
 | networkminer.vm | NetworkMiner is an open source Network Forensic Analysis Tool for Windows, but also works in Linux or Mac OS X. NetworkMiner can be used as a passive network sniffer in order to detect operating systems, sessions, hostnames, open ports etc. without putting any traffic on the network. NetworkMiner can also parse PCAP files for off-line analysis and to reassemble transmitted files and certificates from PCAP files. |
+| nmap.vm | Port scanning utility and nc replacement with extended features |
 | npcap.vm | Npcap is an architecture for packet capture and network analysis for Windows operating systems, consisting of a software library and a network driver. |
 | openvpn.vm | OpenVPN is a full-featured open source SSL VPN solution that accommodates a wide range of configurations. |
 | powercat.vm | PowerShell implementation of netcat functionality |
@@ -305,6 +309,7 @@
 | dependencywalker.vm | Scans PE files and builds a hierarchical tree diagram of all dependent modules |
 | dll-to-exe.vm | Converts a DLL into a ready-to-use EXE |
 | explorersuite.vm | A suite of tools including CFF Explorer and a process viewer. |
+| pdbs.pdbresym.vm | Download PDBs |
 | pe_unmapper.vm | Small tool to convert beteween the PE alignments (raw and virtual) |
 | peanatomist.vm | PE Analysis tool providing detailed information |
 | pebear.vm | Delivers fast and flexible "first view" for malware analysts |
@@ -332,6 +337,7 @@
 | googlechrome.vm | Chrome is a popular web browser. |
 | ipython.vm | A powerful interactive Python shell |
 | nasm.vm | Netwide Assembler |
+| notepadplusplus.vm | Wrapper for Notepad++ |
 | notepadpp.plugin.compare.vm | ComparePlus plugin for Notepad++ |
 | notepadpp.plugin.jstool.vm | A JavaScript (JSON) tool for Notepad++ (formerly JSMinNpp) |
 | notepadpp.plugin.xmltools.vm | XML Tools plugin for Notepad++ |
@@ -340,6 +346,7 @@
 - visualstudio2017buildtools
 - visualstudio2017-workload-vctools
  |
+| vcredist140.vm | Metapackage for Python 3 to ensure all packages use the same Python version. |
 | visualstudio.vm | IDE. |
 | vscode.extension.jupyter.vm | Jupyter notebook support, interactive programming and computing that supports Intellisense, debugging and more. |
 | vscode.extension.python.vm | Python language support with extension access points for IntelliSense (Pylance), Debugging (Python Debugger), linting, formatting, refactoring, unit tests, and more. |
@@ -357,13 +364,6 @@
 | python3.vm | Metapackage for Python 3 to ensure all packages use the same Python version. |
 | uncompyle6.vm | A decompiler for Python 1.0-3.8. |
 | unpyc3.vm | A decompiler for Python 3.7+. |
-
-
-## RE
-
-| Package | Description |
-|---|---|
-| pdbs.pdbresym.vm | Download PDBs |
 
 
 ## Reconnaissance
@@ -396,6 +396,7 @@
 | Package | Description |
 |---|---|
 | reg_export.vm | A CLI that exports the raw content of a registry value to a file |
+| regcool.vm | In addition to all the features that you can find in RegEdit and RegEdt32, RegCool adds many powerful features that allow you to work faster and more efficiently with registry related tasks |
 | registry_explorer.vm | Registry viewer with searching, multi-hive support, plugins, and more. Handles locked files |
 | regshot.vm | Regshot is a small, free and open-source registry compare utility that allows you to quickly take a snapshot of your registry and then compare it with a second one - done after doing system changes or installing a new software product. |
 | total-registry.vm | Replacement for the Windows built-in Regedit.exe tool with improved features. |
@@ -466,18 +467,10 @@
 
 | Package | Description |
 |---|---|
-| capesolo.vm | Standalone sandbox tool with unpacker and debugger |
 | common.vm | Common libraries for VM-packages |
 | dcode.vm | Utility for converting data found on desktop and mobile devices into human-readable timestamps. |
 | debloat.vm | Debloat and performance configurations for Windows OS |
-| ida.plugin.sigmaker.vm | Signature Maker Plugin for IDA Pro 8.3. |
 | installer.vm | Generic installer for custom virtual machines. |
-| netcat.vm | Netcat is a networking utility for reading from and writing to network connections using TCP or UDP. |
-| nmap.vm | Port scanning utility and nc replacement with extended features |
-| notepadplusplus.vm | Wrapper for Notepad++ |
-| regcool.vm | In addition to all the features that you can find in RegEdit and RegEdt32, RegCool adds many powerful features that allow you to work faster and more efficiently with registry related tasks |
-| vcredist140.vm | Metapackage for Python 3 to ensure all packages use the same Python version. |
-| x64dbg.plugin.x64dbgpy.vm | Automating x64dbg using Python. |
 
 
 
