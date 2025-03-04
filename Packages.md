@@ -7,7 +7,7 @@
 |imhex|A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.|
 
 
-##Productivity Tools
+## Productivity Tools
 
 | Package | Description |
 |---|---|
@@ -33,7 +33,7 @@
 |windows-terminal|Windows Terminal is a new, modern, feature-rich, productive terminal application for command-line users.|
 
 
-##Credential Access
+## Credential Access
 
 | Package | Description |
 |---|---|
@@ -58,7 +58,7 @@
 |sharpsecdump|.Net port of the remote SAM + LSA Secrets dumping functionality of impacket's secretsdump.py|
 
 
-##Forensic
+## Forensic
 
 | Package | Description |
 |---|---|
@@ -99,7 +99,7 @@
 |yara|The pattern matching swiss knife|
 
 
-##Utilities
+## Utilities
 
 | Package | Description |
 |---|---|
@@ -123,7 +123,7 @@
 |winscp|WinSCP is an open source free SFTP client, SCP client, FTPS client and FTP client for Windows. Its main function is file transfer between a local and a remote computer.|
 
 
-##Java and Android
+## Java and Android
 
 | Package | Description |
 |---|---|
@@ -134,7 +134,7 @@
 |recaf|java bytecode editor|
 
 
-##Packers
+## Packers
 
 | Package | Description |
 |---|---|
@@ -144,7 +144,7 @@
 |upx|UPX is a free, secure, portable, extendable, high-performance executable packer for several executable formats.|
 
 
-##Reconnaissance
+## Reconnaissance
 
 | Package | Description |
 |---|---|
@@ -169,7 +169,7 @@
 |trustedsec-remote-ops-bof|Addition to Situational Awareness BOFs intended for single task Windows primitives such as creating a task, stopping a service, etc.|
 
 
-##Payload Development
+## Payload Development
 
 | Package | Description |
 |---|---|
@@ -186,7 +186,7 @@
 |unhook-bof|This is a Beacon Object File to refresh DLLs and remove their hooks. The code is from Cylance's Universal Unhooking research.|
 
 
-##File Information
+## File Information
 
 | Package | Description |
 |---|---|
@@ -202,7 +202,7 @@
 |magika|Magika is an AI powered file type detection tool that uses deep learning to provide accurate detection.|
 
 
-##Shellcode
+## Shellcode
 
 | Package | Description |
 |---|---|
@@ -214,14 +214,14 @@
 |shellcode_launcher|Shellcode launcher utility|
 
 
-##Web Application
+## Web Application
 
 | Package | Description |
 |---|---|
 |burp-free|Burp Suite Community Edition is PortSwigger's free integrated platform for performing security testing of web applications.|
 
 
-##Command and Control
+## Command and Control
 
 | Package | Description |
 |---|---|
@@ -233,7 +233,7 @@
 |wmimplant|WMImplant is a PowerShell based tool that leverages WMI to both perform actions against targeted machines, but also as the C2 channel for issuing commands and receiving results.|
 
 
-##Debuggers
+## Debuggers
 
 | Package | Description |
 |---|---|
@@ -253,7 +253,7 @@
 |x64dbg|An open-source x64/x32 debugger for Windows.|
 
 
-##Exploitation
+## Exploitation
 
 | Package | Description |
 |---|---|
@@ -272,7 +272,7 @@
 |whisker|Whisker is a C# tool for taking over Active Directory user and computer accounts by manipulating their msDS-KeyCredentialLink attribute, effectively adding "Shadow Credentials" to the target account.|
 
 
-##dotNet
+## dotNet
 
 | Package | Description |
 |---|---|
@@ -292,7 +292,7 @@
 |sfextract|command-line utility to extract files from single file bundles in .NET|
 
 
-##Disassemblers
+## Disassemblers
 
 | Package | Description |
 |---|---|
@@ -302,7 +302,7 @@
 |idapro|IDA Pro 9 is an interactive DisAssembler and debugger. The installation requires an IDA Pro installer `ida-pro_9*.exe` (and optionally a license file) in the Desktop. Get your installer from https://hex-rays.com/ida-pro.|
 
 
-##PE
+## PE
 
 | Package | Description |
 |---|---|
@@ -318,7 +318,7 @@
 |setdllcharacteristics|A CLI tool for manipulating ASLR, DEP, and check signature flags of PE files|
 
 
-##Documents
+## Documents
 
 | Package | Description |
 |---|---|
@@ -331,7 +331,7 @@
 |pdfstreamdumper|PDFStreamDumper is a free, open source tool to analyze malicious PDF documents.|
 
 
-##Networking
+## Networking
 
 | Package | Description |
 |---|---|
@@ -350,7 +350,7 @@
 |wireshark|Wireshark lets you capture and interactively browse the traffic running on a computer network.|
 
 
-##Wordlists
+## Wordlists
 
 | Package | Description |
 |---|---|
@@ -360,7 +360,7 @@
 |statistically-likely-usernames|This resource contains wordlists for creating statistically likely usernames for use in username-enumeration, simulated password-attacks and other security testing tasks.|
 
 
-##Memory
+## Memory
 
 | Package | Description |
 |---|---|
@@ -369,7 +369,7 @@
 |processdump|Process Dump is a Windows reverse-engineering command-line tool to dump malware memory components back to disk for analysis.|
 
 
-##IDA Plugins
+## IDA Plugins
 
 | Package | Description |
 |---|---|
@@ -386,14 +386,14 @@
 |ida.plugin.xrefer|Custom navigation interface within IDA.|
 
 
-##Delphi
+## Delphi
 
 | Package | Description |
 |---|---|
 |idr|Interactive Delphi Reconstructor|
 
 
-##InnoSetup
+## InnoSetup
 
 | Package | Description |
 |---|---|
@@ -403,7 +403,7 @@
 |isd|Inno Setup Decompiler|
 
 
-##Lateral Movement
+## Lateral Movement
 
 | Package | Description |
 |---|---|
@@ -411,7 +411,7 @@
 |sharpexec|SharpExec is an offensive security C# tool designed to aid with lateral movement.|
 
 
-##Javascript
+## Javascript
 
 | Package | Description |
 |---|---|
@@ -422,14 +422,14 @@
 |obfuscator-io-deobfuscator|A deobfuscator for scripts obfuscated by Obfuscator.io|
 
 
-##Privilege Escalation
+## Privilege Escalation
 
 | Package | Description |
 |---|---|
 |juicypotato|Local Privilege Escalation tool that abuses the SeImpersonatePrivilege to go from a Windows Service Account to NT AUTHORITY\SYSTEM|
 
 
-##Python
+## Python
 
 | Package | Description |
 |---|---|
@@ -441,7 +441,7 @@
 |unpyc3|A decompiler for Python 3.7+.|
 
 
-##Registry
+## Registry
 
 | Package | Description |
 |---|---|
@@ -452,7 +452,7 @@
 |total-registry|Replacement for the Windows built-in Regedit.exe tool with improved features.|
 
 
-##Visual Basic
+## Visual Basic
 
 | Package | Description |
 |---|---|
